@@ -1,0 +1,10 @@
+# Derlenmiş dosyalar
+*.o
+obj/
+bellek_yoneticisi
+bellek_yoneticisi.exe
+
+# Editör geçici dosyaları
+*.save
+*.swp
+.vscode/
