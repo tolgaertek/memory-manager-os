@@ -69,10 +69,11 @@ The system provides a clean terminal interface to interact with the memory pool.
 * **Memory Paging Simulation:** Expanding the emulator to support virtual memory paging and page replacement algorithms (LRU, FIFO).
 
 ## 👨‍💻 Author
-
+**Tolga Ertek**
+* *Computer Engineering Student*
 **Muhammet Vefa Yoksul**
 * *Computer Engineering Student*
-* *Interests: Artificial Intelligence, Embedded Systems & Low-Level Programming.*
+
 
 ---
 *Built with ❤️ for OS enthusiasts*
